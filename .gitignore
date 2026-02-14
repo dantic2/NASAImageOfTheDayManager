@@ -1,0 +1,20 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# IDE
+.nb-gradle/
+nbproject/private/
+nbproject/build-impl.xml
+
+# OS
+.DS_Store
+
+# IntelliJ (ako ikad otvoriš tamo)
+.idea/
+*.iml
+
+# Database credentials
+dao/src/main/resources/config/db.properties
